@@ -78,6 +78,10 @@ Bridge does not update itself. To update, quit Bridge, download the new version 
 
 To remove it, first choose **Disconnect** on each app's page in Bridge, which removes its key from your computer. Then quit Bridge. On a Mac, move it from Applications to the Trash. On Windows, uninstall it under Settings > Apps.
 
+## For developers
+
+To let your own app give jobs to Bridge, see [Connect your app to Lionleaf Bridge](docs/connect-your-app.md).
+
 ## Something went wrong?
 
 Tell the person who sent you here what Bridge shows for the job under **Activity**.
